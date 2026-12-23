@@ -1,3 +1,7 @@
+CategoriesPage 1.9 - 2026.12.23
+===========================================================
+* [fix] Mustek template: use page title and description, show entries count, last entry and last comment (#2)
+
 CategoriesPage 1.8 - 2026.11.22
 ===========================================================
 * [compat] Use adminSimpleMenuBeforeEditV2 behavior, require Dotclear 2.40
